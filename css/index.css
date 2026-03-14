@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+#header {
+    text-align: center;
+    background: rgb(164, 164, 164);
+    height: 100px;
+}
+
+#logo img {
+    left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    border-radius: 50%;
+
+}
+
+#main-pagina-home h1{
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#main-pagina-home h2 {
+    
+}
+
+#main-pagina-home p {
+     color: blue;
+     font-size: 15px;
+}
